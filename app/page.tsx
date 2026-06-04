@@ -388,6 +388,6 @@ export default function Home() {
           Add habit
         </button>
       </div>
-    </div>
+      </div>
   );
 }
